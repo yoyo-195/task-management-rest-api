@@ -1,0 +1,25 @@
+# Build results
+bin/
+obj/
+
+# Database files
+taskmanagement.db
+taskmanagement.db-shm
+taskmanagement.db-wal
+*.sqlite
+*.db
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
