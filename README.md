@@ -150,15 +150,6 @@ GET /api/tasks?status=InProgress&priority=High&search=document&page=1&pageSize=1
 ```bash
 dotnet test
 ```
-
-## Resume Description
-
-**Task Management REST API — C# · ASP.NET Core · EF Core · SQLite · JWT**
-
-- Built a secure RESTful task management API using ASP.NET Core, Entity Framework Core, SQLite, JWT authentication, and Swagger documentation.
-- Implemented user registration/login, password hashing, task CRUD operations, search, filtering, pagination, priority/status tracking, and dashboard reporting.
-- Structured the project using DTOs, services, repository pattern, LINQ queries, unit tests, and GitHub Actions CI for automated build and test validation.
-
 ## Future Improvements
 
 - Add refresh tokens
